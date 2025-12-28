@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>header</title>
+</head>
+<body>
+
+{% if request.session.firstName == None %}
+<h3>Hi, Guest</h3>
+<a href="/indutrading/welcome/"><b>Welcome</b></a> |
+<a href="/indutrading/signin/"><b>Login</b></a> |
+<a href="/indutrading/product/create/"><b>product</b></a>|
+<a href="/indutrading/product/"><b>product-list</b></a>|
+<a href="/indutrading/categories/"><b> Category-list</b></a>|
+<a href="/indutrading/overview/">Overview</a>|
+
+{% else %}
+<h3>Hi, {{ request.session.firstName }}</h3>
+<a href="/indutrading/welcome/"><b>Welcome</b></a> |
+<a href="/indutrading/signin/"><b>Account</b></a>|
+<a href="/indutrading/product/create/"><b>product</b></a>|
+
+
+{% endif %}
+<hr>
+</body>
+</html>

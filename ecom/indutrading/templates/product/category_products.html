@@ -1,0 +1,23 @@
+<h2>{{ category.name }} Products</h2>
+
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Cost</th>
+        <th>Purchase Date</th>
+        <th>Stock</th>
+    </tr>
+
+    {% for p in products %}
+    <tr>
+        <td>{{ p.name }}</td>
+        <td>{{ p.cost }}</td>
+        <td>{{ p.purchase_date }}</td>
+        <td>{{ p.stock }}</td>
+    </tr>
+    {% empty %}
+    <tr>
+        <td colspan="4">No products found</td>
+    </tr>
+    {% endfor %}
+</table>

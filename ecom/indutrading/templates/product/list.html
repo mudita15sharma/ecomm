@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Products</title>
+</head>
+<body>
+
+<h2>Product List</h2>
+
+<table border="1" cellpadding="10">
+    <tr>
+        <th>Name</th>
+        <th>Price</th>
+        <th>Purchase Date</th>
+        <th>Stock</th>
+        <th>Category</th>
+
+    </tr>
+
+    {% for p in products %}
+    <tr>
+        <td>{{ p.name }}</td>
+        <td>{{ p.price }}</td>
+        <td>{{ p.purchase_date }}</td>
+        <td>{{ p.stock }}</td>
+        <td>{{ p.category.name }}</td>
+
+    </tr>
+    {% empty %}
+    <tr>
+        <td colspan="3">No products found</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+</body>
+</html>

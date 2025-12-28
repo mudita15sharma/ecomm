@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Categories</title>
+</head>
+<body>
+
+<h2>Product Categories</h2>
+
+<ul>
+    {% for cat in categories %}
+        <li>
+            <strong>{{ cat.name }}</strong><br>
+            {{ cat.description }}
+        </li>
+    {% empty %}
+        <li>No categories found</li>
+    {% endfor %}
+</ul>
+
+</body>
+</html>
